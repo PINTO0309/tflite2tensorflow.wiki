@@ -1,14 +1,13 @@
 ```bash
 cd ~
-APPVER=v1.10.2
+APPVER=v1.10.3
 PACK=${PWD}/packages/tflite2tensorflow
 
 cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- Added **`--use_experimental_new_quantizer`** option (Default: False)
-- Change EdgeTPU compiler option from **`-sa`** to **`-sad`**' \
+'- Added **`FlexRoll`**' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
