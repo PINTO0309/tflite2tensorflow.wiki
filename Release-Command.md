@@ -1,13 +1,13 @@
 ```bash
 cd ~
-APPVER=v1.10.4
+APPVER=v1.10.5
 PACK=${PWD}/packages/tflite2tensorflow
 
 cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- TensorFlow v2.6.0-rc1 -> v2.6.0' \
+'- **`Select`** bug fixes' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
