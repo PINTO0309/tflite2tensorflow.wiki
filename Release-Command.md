@@ -1,15 +1,13 @@
 ```bash
 cd ~
-APPVER=v1.10.7
+APPVER=v1.10.8
 PACK=${PWD}/packages/tflite2tensorflow
 
 cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- Add **`onnx2json`** and **`json2onnx`** to Docker Image
-- Added **`--edgetpu_compiler_timeout`** option
-- Added **`--edgetpu_num_segments`** option' \
+'- EdgeTPU compile bug fixes' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
