@@ -1,13 +1,13 @@
 ```bash
 cd ~
-APPVER=v1.11.4
+APPVER=v1.11.5
 PACK=${PWD}/packages/tflite2tensorflow
 
 cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- Fixed the decision logic of INT8 inverse quantization' \
+'- Support **`CONV_3D`**, **`CONV_3D_TRANSPOSE`**' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
