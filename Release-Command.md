@@ -1,14 +1,13 @@
 ```bash
 cd ~
-APPVER=v1.11.6
+APPVER=v1.11.7
 PACK=${PWD}/packages/tflite2tensorflow
 
 cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- Optimizing NMS for Myriad Blobs
-    - When **`--optimizing_for_openvino_and_myriad`** is enabled, replace **`NonMaxSuppressionV5`** with **`NonMaxSuppressionV3`**.' \
+'- Support for **`Densify`**' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
