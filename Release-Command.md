@@ -1,13 +1,14 @@
 ```bash
 cd ~
-APPVER=v1.13.0
+APPVER=v1.13.1
 PACK=${PWD}/packages/tflite2tensorflow
 
 cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- Split **`--output_tftrt`** option into **`--output_tftrt_float32`** and **`--output_tftrt_float16`**' \
+'- Adding the **`--rigorous_optimization_for_myriad`** option.
+  - Replace operations that are not supported by myriad with operations that are as feasible as possible.' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
