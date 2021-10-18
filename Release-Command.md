@@ -1,16 +1,14 @@
 ```bash
 cd ~
-APPVER=v1.13.3
+APPVER=v1.13.4
 PACK=${PWD}/packages/tflite2tensorflow
 
 cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- Support for ONNX optimization
-  - extract_constant_to_initializer
-  - eliminate_unused_initializer
-  - Automatic execution of onnx-simplifier' \
+'- Support for AutoML **`Reshape`**
+ - Force replacement of **`sort_result_descending=false`** when **`--output_openvino_and_myriad`** is enabled' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
