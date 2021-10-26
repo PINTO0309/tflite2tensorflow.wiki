@@ -1,13 +1,14 @@
 ```bash
 cd ~
-APPVER=v1.13.6
+APPVER=v1.13.7
 PACK=${PWD}/packages/tflite2tensorflow
 
 cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- Added the ability to automatically attempt to convert to **`NCHW`** format when generating ONNX. It only works correctly for 4D input.' \
+'- Migrating Docker containers to GitHub Container Registry (GHCR)
+`docker pull ghcr.io/pinto0309/openvino2tensorflow:latest`' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
