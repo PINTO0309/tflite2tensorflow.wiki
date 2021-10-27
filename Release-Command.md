@@ -1,14 +1,13 @@
 ```bash
 cd ~
-APPVER=v1.13.7
+APPVER=v1.14.0
 PACK=${PWD}/packages/tflite2tensorflow
 
 cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- Migrating Docker containers to GitHub Container Registry (GHCR)
-`docker pull ghcr.io/pinto0309/openvino2tensorflow:latest`' \
+'- Added the ability to specify output layers. When you want to debug the output values of each operation, you can now censor the output of the model with the specified **`LocationID`**.' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
