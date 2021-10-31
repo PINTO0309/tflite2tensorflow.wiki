@@ -1,6 +1,6 @@
 ```bash
 cd ~
-APPVER=v1.14.3
+APPVER=v1.14.4
 PACK=${PWD}/packages/tflite2tensorflow
 
 cd git/tflite2tensorflow
@@ -8,7 +8,7 @@ gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
 '- **`Densify`** bug fixes
-  - #18 converted mediapipe model pose_detection not work' \
+  - **`hand_landmark_sparse.tflite`**' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
