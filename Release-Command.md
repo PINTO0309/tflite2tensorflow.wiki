@@ -7,8 +7,7 @@ cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- **`Densify`** bug fixes
-  - **`hand_landmark_sparse.tflite`**' \
+'- **`TensorFlow v2.6.0`** -> **`TensorFlow v2.7.0-rc1`**' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
