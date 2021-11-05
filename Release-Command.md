@@ -7,7 +7,7 @@ cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- Fixed the initialization process when starting Docker so that no error is displayed.' \
+'- Fixed the initialization process when starting Docker so that no CUDA error is displayed.' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
