@@ -1,13 +1,13 @@
 ```bash
 cd ~
-APPVER=v1.14.5
+APPVER=v1.14.6
 PACK=${PWD}/packages/tflite2tensorflow
 
 cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- **`TensorFlow v2.6.0`** -> **`TensorFlow v2.7.0-rc1`**' \
+'- Fixed the initialization process when starting Docker so that no error is displayed.' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
