@@ -1,13 +1,14 @@
 ```bash
 cd ~
-APPVER=v1.15.0
+APPVER=v1.15.1
 PACK=${PWD}/packages/tflite2tensorflow
 
 cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- Support for TensorFlow v2.7.0' \
+'- Add **`--disable_onnx_optimization`** option
+  - Specify this option to avoid problems with the onnx-simplifier process.' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
