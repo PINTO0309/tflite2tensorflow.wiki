@@ -7,8 +7,7 @@ cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- Add **`--disable_onnx_optimization`** option
-  - Specify this option to avoid problems with the onnx-simplifier process.' \
+'- TensorRT 8.2.0 EA -> TensorRT 8.2.1 GA' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
