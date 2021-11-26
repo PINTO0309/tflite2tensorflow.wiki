@@ -1,13 +1,13 @@
 ```bash
 cd ~
-APPVER=v1.15.2
+APPVER=v1.15.3
 PACK=${PWD}/packages/tflite2tensorflow
 
 cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- TensorRT 8.2.0 EA -> TensorRT 8.2.1 GA' \
+'- Support for **`SpaceToBatchNd`**, **`BatchToSpaceNd`**' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
