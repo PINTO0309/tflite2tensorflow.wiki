@@ -8,7 +8,7 @@ gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
 '- **`PReLU`** bug fixes
-  - https://github.com/PINTO0309/tflite2tensorflow/issues/19' \
+  - [Convert palm_detection_lite.tflite : ValueError: Tensor data is null. Run allocate_tensors() first](https://github.com/PINTO0309/tflite2tensorflow/issues/19)' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
