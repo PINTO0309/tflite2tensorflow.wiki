@@ -1,14 +1,13 @@
 ```bash
 cd ~
-APPVER=v1.16.2
+APPVER=v1.16.3
 PACK=${PWD}/packages/tflite2tensorflow
 
 cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- **`PReLU`** bug fixes
-  - [Convert palm_detection_lite.tflite : ValueError: Tensor data is null. Run allocate_tensors() first](https://github.com/PINTO0309/tflite2tensorflow/issues/19)' \
+'- Fixes a problem where the TensorFlow optimizer automatically assigns a sequential number **`_n`** to the end of output names.' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
