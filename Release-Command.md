@@ -8,7 +8,7 @@ gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
 '- Fixes a problem where the TensorFlow optimizer automatically assigns a sequential number **`_n`** to the end of output names.
-  - #21' \
+  - #21 Error on converting of face_landmark.tflite' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
