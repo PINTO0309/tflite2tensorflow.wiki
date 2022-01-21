@@ -1,6 +1,6 @@
 ```bash
 cd ~
-APPVER=v1.17.2
+APPVER=v1.18.0
 PACK=${PWD}/packages/tflite2tensorflow
 
 cd git/tflite2tensorflow
