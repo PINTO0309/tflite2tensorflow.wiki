@@ -7,8 +7,11 @@ cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- Add **`onnxruntime-extensions`**
-  - [How to export from TensorFlow to ONNX by importing extra_opset, etc.](https://zenn.dev/pinto0309/scraps/a46835a40c91f5)' \
+'- Support for specifying **`extra_opset`** in ONNX. **`--onnx_extra_opset`** can be converted using an extended opset by specifying the following string. **`com.microsoft:1`** or **`ai.onnx.contrib:1`** or **`ai.onnx.ml:1`**
+  - https://github.com/onnx/tensorflow-onnx/issues/1617
+  - https://github.com/onnx/tensorflow-onnx/blob/master/tf2onnx/constants.py
+  - https://github.com/microsoft/onnxruntime-extensions/blob/main/tutorials/tf2onnx_custom_ops_tutorial.ipynb
+  - https://github.com/microsoft/onnxruntime-extensions' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
