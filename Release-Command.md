@@ -1,17 +1,14 @@
 ```bash
 cd ~
-APPVER=v1.18.0
+APPVER=v1.18.1
 PACK=${PWD}/packages/tflite2tensorflow
 
 cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- Support for specifying **`extra_opset`** in ONNX. **`--onnx_extra_opset`** can be converted using an extended opset by specifying the following string. **`com.microsoft:1`** or **`ai.onnx.contrib:1`** or **`ai.onnx.ml:1`**
-  - https://github.com/onnx/tensorflow-onnx/issues/1617
-  - https://github.com/onnx/tensorflow-onnx/blob/master/tf2onnx/constants.py
-  - https://github.com/microsoft/onnxruntime-extensions/blob/main/tutorials/tf2onnx_custom_ops_tutorial.ipynb
-  - https://github.com/microsoft/onnxruntime-extensions' \
+'- Fixed inverse quantization bug in Full INT8 Quantized model.
+  - https://github.com/PINTO0309/tflite2tensorflow/issues/25' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
