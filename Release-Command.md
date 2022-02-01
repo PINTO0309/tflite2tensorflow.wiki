@@ -7,8 +7,8 @@ cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- Fixed inverse quantization bug in Full INT8 Quantized model.
-  - https://github.com/PINTO0309/tflite2tensorflow/issues/25' \
+'- TensorFlow v2.8.0-rc0 -> v2.8.0-rc1
+- TensorFlow Lite v2.8.0-rc0 -> v2.8.0-rc1' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
