@@ -1,14 +1,15 @@
 ```bash
 cd ~
-APPVER=v1.18.4
+APPVER=v1.19.0
 PACK=${PWD}/packages/tflite2tensorflow
 
 cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- Add **`--disable_onnx_nchw_conversion`** option
-  - Holds the shape of the input in **`NHWC`**.' \
+'- Add **`--optimizing_for_coreml`** option
+  - Optimize **`resize_bilinear`** and **`resize_nearest_neighbor`** for CoreML.
+- Renamed **`--optimizing_hardswish_for_edgetpu`** option to **`--optimizing_for_edgetpu option`**' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
