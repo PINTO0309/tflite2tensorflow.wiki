@@ -1,18 +1,25 @@
 ```bash
 cd ~
-APPVER=v1.19.1
+APPVER=v1.20.0
 PACK=${PWD}/packages/tflite2tensorflow
 
 cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- Fixed a bug in **`resize_nearest_neighbor`** during CoreML optimization.' \
+'- Added support for the following.
+  - onnxruntime-gpu (CUDA, TensorRT)
+  - gluoncv
+  - TVM (CUDA, TensorRT)
+  - LLVM
+  - NNPACK
+  - WSL2 OpenCL' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
 ${PACK}/nv-tensorrt-repo-ubuntu2004-cuda11.4-trt8.2.3.0-ga-20220113_1-1_amd64.deb \
 ${PACK}/tensorflow-2.8.0-cp38-none-linux_x86_64.whl \
 ${PACK}/tflite_runtime-2.8.0-cp38-none-linux_x86_64.whl \
-${PACK}/sclblonnx-0.1.9_nvc-py3-none-any.whl
+${PACK}/sclblonnx-0.1.9_nvc-py3-none-any.whl \
+${PACK}/onnxruntime_gpu-1.11.0-cp38-none-linux_x86_64.whl
 ```
