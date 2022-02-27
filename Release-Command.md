@@ -1,19 +1,14 @@
 ```bash
 cd ~
-APPVER=v1.20.0
+APPVER=v1.20.1
 PACK=${PWD}/packages/tflite2tensorflow
 
 cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- Added support for the following.
-  - onnxruntime-gpu (CUDA, TensorRT)
-  - gluoncv
-  - TVM (CUDA, TensorRT)
-  - LLVM
-  - NNPACK
-  - WSL2 OpenCL' \
+'- Added EdgeTPU optimization process for **`ArgMax`**.
+  - When converted with **`--optimizing_for_edgetpu`**, **`ArgMax`** is replaced by **`tf.math.reduce_max`**, **`tf.subtract`**, **`tf.math.minimum`**, and **`tf.multiply`**.' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
