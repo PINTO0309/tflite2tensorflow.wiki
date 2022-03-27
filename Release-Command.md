@@ -1,13 +1,13 @@
 ```bash
 cd ~
-APPVER=v1.20.2
+APPVER=v1.20.3
 PACK=${PWD}/packages/tflite2tensorflow
 
 cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- Support for **`OpenVINOExecutionProvider`** for onnxruntime_gpu' \
+'- Support for **`transform_landmarks`**, **`transform_tensor_bilinear`**, **`landmarks_to_transform_matrix`** for tensorflow-2.8.0-cp38-none-linux_x86_64' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
