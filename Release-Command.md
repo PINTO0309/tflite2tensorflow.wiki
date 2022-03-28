@@ -7,7 +7,8 @@ cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- Fixed NCHW conversion bug on ONNX export' \
+'- Fixed NCHW conversion bug on ONNX export
+- Remove NNPACK' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
