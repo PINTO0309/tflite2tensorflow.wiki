@@ -1,15 +1,13 @@
 ```bash
 cd ~
-APPVER=v1.20.5
+APPVER=v1.20.6
 PACK=${PWD}/packages/tflite2tensorflow
 
 cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- Fixed NCHW conversion bug on ONNX export
-- Remove NNPACK
-- Update **`schema.fbs`**' \
+'- Support for MediaPipe Custom OP **`transform_landmarks`**,**`transform_tensor_bilinear`**,**`landmarks_to_transform_matrix`**' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
