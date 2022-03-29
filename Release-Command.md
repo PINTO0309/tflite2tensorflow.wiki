@@ -8,7 +8,7 @@ gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
 '- Added Unity Barracuda support option for GatherND (gather_nd)
-  - **`--optimizing_barracuda`**' \
+  - **`--optimizing_barracuda`** \
   - Generates ONNX by replacing Barracuda unsupported layers with standard layers. For example, **`GatherND`**' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
