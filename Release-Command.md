@@ -9,7 +9,7 @@ gh release create ${APPVER} \
 --notes \
 '- Added Unity Barracuda support option for GatherND (gather_nd)
   - **`--optimizing_barracuda`**' \
-  - Generates ONNX by replacing Barracuda unsupported layers with standard layers. For example, **`GatherND`**.
+  - Generates ONNX by replacing Barracuda unsupported layers with standard layers. For example, **`GatherND`**' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
