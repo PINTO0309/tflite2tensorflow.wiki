@@ -7,7 +7,7 @@ cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- face_landmark_with_attention to OAK
+'- Support for conversion of face_landmark_with_attention to OAK
   - issue: [Add option to optimize tf.math.reduce_prod to Myriad (OAK) #29](https://github.com/PINTO0309/tflite2tensorflow/issues/29)' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
