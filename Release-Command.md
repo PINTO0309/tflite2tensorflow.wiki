@@ -1,14 +1,20 @@
 ```bash
 cd ~
-APPVER=v1.20.8
+APPVER=v1.20.9
 PACK=${PWD}/packages/tflite2tensorflow
 
 cd git/tflite2tensorflow
 gh release create ${APPVER} \
 --title "tflite2tensorflow ${APPVER}" \
 --notes \
-'- Support for conversion of face_landmark_with_attention to OAK
-  - issue: [Add option to optimize tf.math.reduce_prod to Myriad (OAK) #29](https://github.com/PINTO0309/tflite2tensorflow/issues/29)' \
+'1. sne4onnx
+2. snd4onnx
+3. snc4onnx
+4. scs4onnx
+5. sog4onnx
+6. sam4onnx
+7. soc4onnx
+8. scc4onnx' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
